@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+<text transform="translate(16 15) rotate(0)" font-family="Noto Sans CJK SC" font-weight="700" font-size="3.1" fill="#326B61" text-anchor="start">OAK   /   KAPOK     +     2021.07.08</text>
+<text transform="translate(194 15) rotate(0)" font-family="Noto Sans CJK SC" font-weight="700" font-size="3.1" fill="#326B61" text-anchor="end">02    工程制图     /     尺寸提案    V01</text>
+<path d="M16 19 L194 19" fill="none" stroke="#326B61" stroke-width="0.4"/>
+<text transform="translate(16 32) rotate(0)" font-family="Noto Serif CJK SC" font-weight="700" font-size="7.5" fill="#232E2C" text-anchor="start">吊坠纸样  /  1∶1</text>
+<text transform="translate(16 41) rotate(0)" font-family="Noto Sans CJK SC" font-weight="400" font-size="3.45" fill="#51645F" text-anchor="start">A4 纵向，按实际大小（100%）打印，关闭“适合页面”。先量下方校准线，再沿外轮廓剪下试戴。</text>
+<path d="M16 280 L194 280" fill="none" stroke="#326B61" stroke-width="0.32"/>
+<text transform="translate(16 287) rotate(0)" font-family="Noto Sans CJK SC" font-weight="400" font-size="3.05" fill="#51645F" text-anchor="start">橡树叶与木棉花     /     仅供比选与试戴，孔位和镶口待实物复核。</text>
+<text transform="translate(194 287) rotate(0)" font-family="Noto Sans CJK SC" font-weight="700" font-size="3.2" fill="#326B61" text-anchor="end">01   /   02</text>
+<path d="M16 54 L66 54" fill="none" stroke="#232E2C" stroke-width="0.32"/>
+<path d="M16 54 L16 51" fill="none" stroke="#232E2C" stroke-width="0.24"/>
+<path d="M21 54 L21 52.5" fill="none" stroke="#232E2C" stroke-width="0.24"/>
+<path d="M26 54 L26 51" fill="none" stroke="#232E2C" stroke-width="0.24"/>
+<path d="M31 54 L31 52.5" fill="none" stroke="#232E2C" stroke-width="0.24"/>
+<path d="M36 54 L36 51" fill="none" stroke="#232E2C" stroke-width="0.24"/>
+<path d="M41 54 L41 52.5" fill="none" stroke="#232E2C" stroke-width="0.24"/>
+<path d="M46 54 L46 51" fill="none" stroke="#232E2C" stroke-width="0.24"/>
+<path d="M51 54 L51 52.5" fill="none" stroke="#232E2C" stroke-width="0.24"/>
+<path d="M56 54 L56 51" fill="none" stroke="#232E2C" stroke-width="0.24"/>
+<path d="M61 54 L61 52.5" fill="none" stroke="#232E2C" stroke-width="0.24"/>
+<path d="M66 54 L66 51" fill="none" stroke="#232E2C" stroke-width="0.24"/>
+<text transform="translate(71 55) rotate(0)" font-family="Noto Sans CJK SC" font-weight="700" font-size="3.35" fill="#232E2C" text-anchor="start">50 mm 校准线</text>
+<text transform="translate(194 55) rotate(0)" font-family="Noto Sans CJK SC" font-weight="400" font-size="3.25" fill="#51645F" text-anchor="end">尺寸为高 × 宽，单位 mm，不含活动吊环。</text>
+<text transform="translate(16 69) rotate(0)" font-family="Noto Sans CJK SC" font-weight="700" font-size="3.65" fill="#326B61" text-anchor="start">尺寸选择</text>
+<text transform="translate(90 69) rotate(0)" font-family="Noto Sans CJK SC" font-weight="700" font-size="3.65" fill="#326B61" text-anchor="middle">橡树叶</text>
+<text transform="translate(157 69) rotate(0)" font-family="Noto Sans CJK SC" font-weight="700" font-size="3.65" fill="#326B61" text-anchor="middle">木棉花</text>
+<path d="M16 74 L194 74" fill="none" stroke="#BBCBC5" stroke-width="0.23"/>
+<text transform="translate(16 98) rotate(0)" font-family="Noto Sans CJK SC" font-weight="700" font-size="4.65" fill="#232E2C" text-anchor="start">A    小号</text>
+<text transform="translate(16 106) rotate(0)" font-family="Noto Sans CJK SC" font-weight="400" font-size="3.45" fill="#51645F" text-anchor="start">偏轻巧</text>
+<g transform="translate(83.5 84.0) scale(0.8666666666666667 0.8666666666666667)">
+<path d="M7.5 0 C8.55 0 9.4 .85 9.4 1.95 C9.4 2.88 8.96 3.43 9.06 4.33 C9.2 5.82 10.34 6.86 12.29 8.02 C14.25 9.16 14.13 11.52 12.12 10.9 C10.59 10.44 10.56 11.69 12.01 12.75 C13.85 14.1 15 14.92 15 16.91 C15 18.31 14.15 19.11 12.65 18.42 C10.96 17.64 10.41 18.71 11.47 19.96 C12.43 21.13 13.71 22.46 12.44 23.26 C11.14 24.08 10.47 22.31 9.85 23.21 C9.32 23.99 10.49 25.29 9.95 26.92 C9.51 28.22 8.04 30 7.35 30 C6.21 30 7.08 27.26 5.73 27.42 C4.04 27.66 3.15 26.29 4.19 24.2 C5.2 22.17 4.77 21.42 3.28 22.26 C1.29 23.39 .27 22.48 .54 20.43 C.82 18.31 2.68 17.87 3.52 16.56 C4.33 15.27 3.66 14.53 2.32 15.17 C1.15 15.73 0 15.82 0 14.41 C0 12.91 1.44 11.51 3.4 10.91 C5.4 10.3 5.63 8.83 4.33 8.97 C2.61 9.14 2.92 7.23 4.52 6.53 C6.03 5.86 6.43 4.68 5.9 3.17 C5.3 1.56 5.83 0 7.5 0 Z" fill="#F0F1EC" stroke="#232E2C" stroke-width="0.13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M7.53 3.59 C8.19 8.86 6.34 13.28 7.03 18.94 S9.72 25.56 7.35 29.03 M7.63 5.12 C7.43 6.67 5.69 6.84 4.45 7.77 M7.59 6.25 C7.9 8.17 10.23 8.5 11.69 9.94 M7.37 8.81 C6.55 11.86 3.48 11.38 1.59 13.86 M7.12 11.1 C7.57 14.5 11.85 14.12 13.43 16.91 M6.94 14.69 C6.55 17.55 3.38 17.72 2.42 20.42 M7 18.57 C7.33 20.51 9.02 20.49 10.68 22.02 M7.56 21.84 C7.79 23.11 6.35 23.65 5.49 25.17" fill="none" stroke="#51645F" stroke-width="0.086" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="7.5" cy="2" r="0.75" fill="white" stroke="#232E2C" stroke-width="0.095"/>
+</g>
+<g transform="translate(147.0 87.5) scale(0.8695652173913043 0.8636363636363636)">
+<path d="M11.5 0 C12.61 0 15.28 2.06 15.42 4.23 C15.55 6.15 14.12 7.66 13.8 8.29 C15.01 7.43 16.49 6.42 18.84 6.5 C20.7 6.56 21 8.28 22.67 9.61 C22.91 9.8 23 10.12 23 10.44 C23 13.02 20.97 15.2 18.9 14.78 C17.87 14.57 16.45 13.92 15.9 13.73 C18.71 15.68 19.97 18.92 17.06 21.58 C16.74 21.87 16.65 22 16.11 22 C13.22 22 11.34 20.03 11.47 16.38 C10.67 19.75 8.69 21.61 5.81 21.14 C4.28 20.89 3.92 21.67 3.07 20.69 C1.48 18.86 2.41 15.34 5.81 13.86 C2.69 14.64 1.98 13.08 .86 10.94 C.33 9.92 0 9.19 0 8.72 C0 7.82 2.13 6.11 4.02 5.64 C6.55 5.01 7.82 6.06 9.02 7.98 C7.98 5.44 7.2 3.44 9.02 1.72 C9.91 .89 10.76 0 11.5 0 Z" fill="#F0F1EC" stroke="#232E2C" stroke-width="0.13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.35 10.22 Q10.36 7.73 10.75 5.06 M11.68 10.25 Q11.37 7.06 12.52 5.41 M12 10.4 Q12.46 9.21 13.8 8.29 M12.14 10.51 Q14.03 8.39 17.05 8.12 M12.54 10.97 Q15.26 9.59 17.83 9.96 M12.82 11.57 Q15.26 10.88 17.36 11.78 M12.84 12.13 Q14.23 12.57 15.9 13.73 M12.76 12.47 Q15.19 13.85 16.39 16.39 M12.29 12.77 Q14.62 14.84 15 17.32 M11.98 13 Q13.62 15.64 13.48 16.68 M11.47 13 Q11.58 14.77 11.47 16.38 M11.06 12.97 Q10.74 15.45 9.26 17.54 M10.49 12.79 Q9.38 15.61 7.22 16.97 M10.09 12.51 Q8.54 14.83 6.32 15.72 M9.89 12.01 Q7.36 13.57 5.81 13.86 M9.9 11.46 Q7.45 11.55 4.93 10.84 M10.05 11.18 Q7.19 10.34 5.08 8.55 M10.31 10.8 Q7.94 9.27 6.55 7.22 M10.8 10.55 Q9.61 9.1 9.02 7.98" fill="none" stroke="#51645F" stroke-width="0.086" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="11.35" cy="11.62" r="1.63" fill="#ECE4D8" stroke="#232E2C" stroke-width="0.09"/>
+<circle cx="11.35" cy="11.62" r="1.25" fill="#94373B" stroke="#652A2B" stroke-width="0.075"/>
+<path d="M10.38 11.64 L11 10.78 L11.77 10.99 L12.15 11.62 L11.57 12.49 L10.97 12.38 Z" fill="none" stroke="#DA8985" stroke-width="0.055" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="11.5" cy="2" r="0.75" fill="white" stroke="#232E2C" stroke-width="0.095"/>
+</g>
+<text transform="translate(90 123) rotate(0)" font-family="Noto Sans CJK SC" font-weight="700" font-size="3.65" fill="#232E2C" text-anchor="middle">26 × 13</text>
+<text transform="translate(157 123) rotate(0)" font-family="Noto Sans CJK SC" font-weight="700" font-size="3.65" fill="#232E2C" text-anchor="middle">19 × 20</text>
+<path d="M16 130 L194 130" fill="none" stroke="#BBCBC5" stroke-width="0.23"/>
+<text transform="translate(16 154) rotate(0)" font-family="Noto Sans CJK SC" font-weight="700" font-size="4.65" fill="#94373B" text-anchor="start">B    推荐</text>
+<text transform="translate(16 162) rotate(0)" font-family="Noto Sans CJK SC" font-weight="400" font-size="3.45" fill="#51645F" text-anchor="start">日常佩戴</text>
+<g transform="translate(82.5 138.0) scale(1.0 1.0)">
+<path d="M7.5 0 C8.55 0 9.4 .85 9.4 1.95 C9.4 2.88 8.96 3.43 9.06 4.33 C9.2 5.82 10.34 6.86 12.29 8.02 C14.25 9.16 14.13 11.52 12.12 10.9 C10.59 10.44 10.56 11.69 12.01 12.75 C13.85 14.1 15 14.92 15 16.91 C15 18.31 14.15 19.11 12.65 18.42 C10.96 17.64 10.41 18.71 11.47 19.96 C12.43 21.13 13.71 22.46 12.44 23.26 C11.14 24.08 10.47 22.31 9.85 23.21 C9.32 23.99 10.49 25.29 9.95 26.92 C9.51 28.22 8.04 30 7.35 30 C6.21 30 7.08 27.26 5.73 27.42 C4.04 27.66 3.15 26.29 4.19 24.2 C5.2 22.17 4.77 21.42 3.28 22.26 C1.29 23.39 .27 22.48 .54 20.43 C.82 18.31 2.68 17.87 3.52 16.56 C4.33 15.27 3.66 14.53 2.32 15.17 C1.15 15.73 0 15.82 0 14.41 C0 12.91 1.44 11.51 3.4 10.91 C5.4 10.3 5.63 8.83 4.33 8.97 C2.61 9.14 2.92 7.23 4.52 6.53 C6.03 5.86 6.43 4.68 5.9 3.17 C5.3 1.56 5.83 0 7.5 0 Z" fill="#F0F1EC" stroke="#232E2C" stroke-width="0.13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M7.53 3.59 C8.19 8.86 6.34 13.28 7.03 18.94 S9.72 25.56 7.35 29.03 M7.63 5.12 C7.43 6.67 5.69 6.84 4.45 7.77 M7.59 6.25 C7.9 8.17 10.23 8.5 11.69 9.94 M7.37 8.81 C6.55 11.86 3.48 11.38 1.59 13.86 M7.12 11.1 C7.57 14.5 11.85 14.12 13.43 16.91 M6.94 14.69 C6.55 17.55 3.38 17.72 2.42 20.42 M7 18.57 C7.33 20.51 9.02 20.49 10.68 22.02 M7.56 21.84 C7.79 23.11 6.35 23.65 5.49 25.17" fill="none" stroke="#51645F" stroke-width="0.086" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="7.5" cy="2" r="0.75" fill="white" stroke="#232E2C" stroke-width="0.095"/>
+</g>
+<g transform="translate(145.5 142.0) scale(1.0 1.0)">
+<path d="M11.5 0 C12.61 0 15.28 2.06 15.42 4.23 C15.55 6.15 14.12 7.66 13.8 8.29 C15.01 7.43 16.49 6.42 18.84 6.5 C20.7 6.56 21 8.28 22.67 9.61 C22.91 9.8 23 10.12 23 10.44 C23 13.02 20.97 15.2 18.9 14.78 C17.87 14.57 16.45 13.92 15.9 13.73 C18.71 15.68 19.97 18.92 17.06 21.58 C16.74 21.87 16.65 22 16.11 22 C13.22 22 11.34 20.03 11.47 16.38 C10.67 19.75 8.69 21.61 5.81 21.14 C4.28 20.89 3.92 21.67 3.07 20.69 C1.48 18.86 2.41 15.34 5.81 13.86 C2.69 14.64 1.98 13.08 .86 10.94 C.33 9.92 0 9.19 0 8.72 C0 7.82 2.13 6.11 4.02 5.64 C6.55 5.01 7.82 6.06 9.02 7.98 C7.98 5.44 7.2 3.44 9.02 1.72 C9.91 .89 10.76 0 11.5 0 Z" fill="#F0F1EC" stroke="#232E2C" stroke-width="0.13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.35 10.22 Q10.36 7.73 10.75 5.06 M11.68 10.25 Q11.37 7.06 12.52 5.41 M12 10.4 Q12.46 9.21 13.8 8.29 M12.14 10.51 Q14.03 8.39 17.05 8.12 M12.54 10.97 Q15.26 9.59 17.83 9.96 M12.82 11.57 Q15.26 10.88 17.36 11.78 M12.84 12.13 Q14.23 12.57 15.9 13.73 M12.76 12.47 Q15.19 13.85 16.39 16.39 M12.29 12.77 Q14.62 14.84 15 17.32 M11.98 13 Q13.62 15.64 13.48 16.68 M11.47 13 Q11.58 14.77 11.47 16.38 M11.06 12.97 Q10.74 15.45 9.26 17.54 M10.49 12.79 Q9.38 15.61 7.22 16.97 M10.09 12.51 Q8.54 14.83 6.32 15.72 M9.89 12.01 Q7.36 13.57 5.81 13.86 M9.9 11.46 Q7.45 11.55 4.93 10.84 M10.05 11.18 Q7.19 10.34 5.08 8.55 M10.31 10.8 Q7.94 9.27 6.55 7.22 M10.8 10.55 Q9.61 9.1 9.02 7.98" fill="none" stroke="#51645F" stroke-width="0.086" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="11.35" cy="11.62" r="1.63" fill="#ECE4D8" stroke="#232E2C" stroke-width="0.09"/>
+<circle cx="11.35" cy="11.62" r="1.25" fill="#94373B" stroke="#652A2B" stroke-width="0.075"/>
+<path d="M10.38 11.64 L11 10.78 L11.77 10.99 L12.15 11.62 L11.57 12.49 L10.97 12.38 Z" fill="none" stroke="#DA8985" stroke-width="0.055" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="11.5" cy="2" r="0.75" fill="white" stroke="#232E2C" stroke-width="0.095"/>
+</g>
+<text transform="translate(90 179) rotate(0)" font-family="Noto Sans CJK SC" font-weight="700" font-size="3.65" fill="#232E2C" text-anchor="middle">30 × 15</text>
+<text transform="translate(157 179) rotate(0)" font-family="Noto Sans CJK SC" font-weight="700" font-size="3.65" fill="#232E2C" text-anchor="middle">22 × 23</text>
+<path d="M16 186 L194 186" fill="none" stroke="#BBCBC5" stroke-width="0.23"/>
+<text transform="translate(16 210) rotate(0)" font-family="Noto Sans CJK SC" font-weight="700" font-size="4.65" fill="#232E2C" text-anchor="start">C    大号</text>
+<text transform="translate(16 218) rotate(0)" font-family="Noto Sans CJK SC" font-weight="400" font-size="3.45" fill="#51645F" text-anchor="start">轮廓更醒目</text>
+<g transform="translate(81.5 192.0) scale(1.1333333333333333 1.1333333333333333)">
+<path d="M7.5 0 C8.55 0 9.4 .85 9.4 1.95 C9.4 2.88 8.96 3.43 9.06 4.33 C9.2 5.82 10.34 6.86 12.29 8.02 C14.25 9.16 14.13 11.52 12.12 10.9 C10.59 10.44 10.56 11.69 12.01 12.75 C13.85 14.1 15 14.92 15 16.91 C15 18.31 14.15 19.11 12.65 18.42 C10.96 17.64 10.41 18.71 11.47 19.96 C12.43 21.13 13.71 22.46 12.44 23.26 C11.14 24.08 10.47 22.31 9.85 23.21 C9.32 23.99 10.49 25.29 9.95 26.92 C9.51 28.22 8.04 30 7.35 30 C6.21 30 7.08 27.26 5.73 27.42 C4.04 27.66 3.15 26.29 4.19 24.2 C5.2 22.17 4.77 21.42 3.28 22.26 C1.29 23.39 .27 22.48 .54 20.43 C.82 18.31 2.68 17.87 3.52 16.56 C4.33 15.27 3.66 14.53 2.32 15.17 C1.15 15.73 0 15.82 0 14.41 C0 12.91 1.44 11.51 3.4 10.91 C5.4 10.3 5.63 8.83 4.33 8.97 C2.61 9.14 2.92 7.23 4.52 6.53 C6.03 5.86 6.43 4.68 5.9 3.17 C5.3 1.56 5.83 0 7.5 0 Z" fill="#F0F1EC" stroke="#232E2C" stroke-width="0.13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M7.53 3.59 C8.19 8.86 6.34 13.28 7.03 18.94 S9.72 25.56 7.35 29.03 M7.63 5.12 C7.43 6.67 5.69 6.84 4.45 7.77 M7.59 6.25 C7.9 8.17 10.23 8.5 11.69 9.94 M7.37 8.81 C6.55 11.86 3.48 11.38 1.59 13.86 M7.12 11.1 C7.57 14.5 11.85 14.12 13.43 16.91 M6.94 14.69 C6.55 17.55 3.38 17.72 2.42 20.42 M7 18.57 C7.33 20.51 9.02 20.49 10.68 22.02 M7.56 21.84 C7.79 23.11 6.35 23.65 5.49 25.17" fill="none" stroke="#51645F" stroke-width="0.086" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="7.5" cy="2" r="0.75" fill="white" stroke="#232E2C" stroke-width="0.095"/>
+</g>
+<g transform="translate(144.0 196.5) scale(1.1304347826086956 1.1363636363636365)">
+<path d="M11.5 0 C12.61 0 15.28 2.06 15.42 4.23 C15.55 6.15 14.12 7.66 13.8 8.29 C15.01 7.43 16.49 6.42 18.84 6.5 C20.7 6.56 21 8.28 22.67 9.61 C22.91 9.8 23 10.12 23 10.44 C23 13.02 20.97 15.2 18.9 14.78 C17.87 14.57 16.45 13.92 15.9 13.73 C18.71 15.68 19.97 18.92 17.06 21.58 C16.74 21.87 16.65 22 16.11 22 C13.22 22 11.34 20.03 11.47 16.38 C10.67 19.75 8.69 21.61 5.81 21.14 C4.28 20.89 3.92 21.67 3.07 20.69 C1.48 18.86 2.41 15.34 5.81 13.86 C2.69 14.64 1.98 13.08 .86 10.94 C.33 9.92 0 9.19 0 8.72 C0 7.82 2.13 6.11 4.02 5.64 C6.55 5.01 7.82 6.06 9.02 7.98 C7.98 5.44 7.2 3.44 9.02 1.72 C9.91 .89 10.76 0 11.5 0 Z" fill="#F0F1EC" stroke="#232E2C" stroke-width="0.13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.35 10.22 Q10.36 7.73 10.75 5.06 M11.68 10.25 Q11.37 7.06 12.52 5.41 M12 10.4 Q12.46 9.21 13.8 8.29 M12.14 10.51 Q14.03 8.39 17.05 8.12 M12.54 10.97 Q15.26 9.59 17.83 9.96 M12.82 11.57 Q15.26 10.88 17.36 11.78 M12.84 12.13 Q14.23 12.57 15.9 13.73 M12.76 12.47 Q15.19 13.85 16.39 16.39 M12.29 12.77 Q14.62 14.84 15 17.32 M11.98 13 Q13.62 15.64 13.48 16.68 M11.47 13 Q11.58 14.77 11.47 16.38 M11.06 12.97 Q10.74 15.45 9.26 17.54 M10.49 12.79 Q9.38 15.61 7.22 16.97 M10.09 12.51 Q8.54 14.83 6.32 15.72 M9.89 12.01 Q7.36 13.57 5.81 13.86 M9.9 11.46 Q7.45 11.55 4.93 10.84 M10.05 11.18 Q7.19 10.34 5.08 8.55 M10.31 10.8 Q7.94 9.27 6.55 7.22 M10.8 10.55 Q9.61 9.1 9.02 7.98" fill="none" stroke="#51645F" stroke-width="0.086" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="11.35" cy="11.62" r="1.63" fill="#ECE4D8" stroke="#232E2C" stroke-width="0.09"/>
+<circle cx="11.35" cy="11.62" r="1.25" fill="#94373B" stroke="#652A2B" stroke-width="0.075"/>
+<path d="M10.38 11.64 L11 10.78 L11.77 10.99 L12.15 11.62 L11.57 12.49 L10.97 12.38 Z" fill="none" stroke="#DA8985" stroke-width="0.055" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="11.5" cy="2" r="0.75" fill="white" stroke="#232E2C" stroke-width="0.095"/>
+</g>
+<text transform="translate(90 235) rotate(0)" font-family="Noto Sans CJK SC" font-weight="700" font-size="3.65" fill="#232E2C" text-anchor="middle">34 × 17</text>
+<text transform="translate(157 235) rotate(0)" font-family="Noto Sans CJK SC" font-weight="700" font-size="3.65" fill="#232E2C" text-anchor="middle">25 × 26</text>
+<path d="M16 242 L194 242" fill="none" stroke="#BBCBC5" stroke-width="0.23"/>
+<text transform="translate(16 252) rotate(0)" font-family="Noto Sans CJK SC" font-weight="700" font-size="4.1" fill="#326B61" text-anchor="start">先剪 B 款，再按各自的佩戴习惯调整</text>
+<text transform="translate(16 260) rotate(0)" font-family="Noto Sans CJK SC" font-weight="400" font-size="3.25" fill="#232E2C" text-anchor="start">把纸样贴在计划佩戴的链长位置，退到一米外看正面，再坐下看是否碰到衣领。两枚可以分别选号。</text>
+<text transform="translate(16 267) rotate(0)" font-family="Noto Sans CJK SC" font-weight="400" font-size="3.25" fill="#232E2C" text-anchor="start">纸样只比较外形和大小。厚度、重量与吊环活动空间，用同厚铜板试做后再确认。</text>
+<text transform="translate(16 274) rotate(0)" font-family="Noto Sans CJK SC" font-weight="400" font-size="3.25" fill="#51645F" text-anchor="start">三组轮廓中的吊孔和花心随造型等比示意，实际尺寸见第 2 页的 B 款提案。</text>
+</svg>
